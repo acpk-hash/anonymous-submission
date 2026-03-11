@@ -4,7 +4,7 @@ This repository contains the implementation of **Prism**, a family of efficient,
 
 ## Overview
 
-Prism addresses the $O(N_s)$ communication and computation bottleneck of the state-of-the-art FPHC baseline (Son et al., ASIACRYPT 2024) through a *Cluster-then-Match* design:
+Prism addresses the $O(N_s)$ communication and computation bottleneck of the state-of-the-art FPHC baseline through a *Cluster-then-Match* design:
 
 1. A lightweight ANN routing phase prunes the sender database to $L \leq M$ candidates before any FHE computation.
 2. **Column-wise batch encoding** packs all $L$ candidates into a *single* CKKS ciphertext.
