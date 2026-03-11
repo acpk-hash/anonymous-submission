@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.a
+*.so
+*.log
+.DS_Store
+*.swp
+results/logs/
